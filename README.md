@@ -1,6 +1,7 @@
 # SO-101 손 따라하기 (웹캠 2대)
 
 > **제코지** — AI를 세상 밖으로 꺼내기 · [YouTube @jecozy](https://www.youtube.com/@jecozy) · [Instagram @jecozy_](https://www.instagram.com/jecozy_)
+>
 > 이 코드로 해 보셨다면 영상이나 사진에 태그해 주세요. 궁금한 점은 Issues에 남겨 주세요.
 
 웹캠 2대로 손을 보고, LeRobot SO-101 팔로워 팔이 손을 그대로 따라 움직여요.
