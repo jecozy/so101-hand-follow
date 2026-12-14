@@ -1,0 +1,14 @@
+{
+ "_help": "Copied to config.json on first run. Edit config.json, not this file. See README.",
+ "port": "",
+ "lerobot_calibration": "",
+ "cams": [0, 1],
+ "camera_size": [640, 480],
+ "top_cam_height_cm": 65,
+ "palm_cm": 8.1,
+ "top_forward": "down",
+ "side_up": "up",
+ "desk_strip": false,
+ "run_seconds": 3600,
+ "rig": {"lost": "home", "wrist_follow": true, "pitch_rate_dps": 90.0, "pitch_deadband_deg": 3.0}
+}
